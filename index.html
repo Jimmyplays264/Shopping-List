@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Football Team Editor</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="topbar">
+    <button id="exportBtn">📸 Export PNG</button>
+    <div id="playerCount">Players: 0</div>
+  </div>
+
+  <div class="pitch">
+    <div class="goal left-goal"></div>
+    <div class="field" id="field"></div>
+    <div class="goal right-goal"></div>
+  </div>
+
+  <button class="add-btn" id="addBtn">+</button>
+
+  <aside class="sidebar" id="sidebar">
+    <div class="inner">
+      <h3>Edit Player</h3>
+      <label>Name</label>
+      <input type="text" id="playerName" />
+      <label>Number</label>
+      <input type="number" id="playerNumber" min="0" max="99" />
+      <label>Color</label>
+      <input type="color" id="playerColor" />
+      <label>Size</label>
+      <input type="number" id="playerSize" min="40" max="120" />
+      <button id="saveBtn">Save</button>
+      <button id="cancelBtn">Cancel</button>
+      <button id="deleteBtn">Delete</button>
+    </div>
+  </aside>
+
+  <script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
